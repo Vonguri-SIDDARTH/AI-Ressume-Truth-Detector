@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Resume Truth Detector</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- LOGIN SCREEN -->
+    <div id="login-container" class="card">
+        <h2>Welcome Back</h2>
+        <p>Login to access the AI Resume Truth Detector</p>
+        <div class="form-group">
+            <input type="text" id="username" placeholder="Enter Username">
+            <input type="password" id="password" placeholder="Enter Password">
+            <button id="loginBtn" class="btn">Login</button>
+        </div>
+    </div>
+
+    <!-- MAIN APP SCREEN (Hidden by default) -->
+    <div id="app-container" class="card hidden">
+        <h1>AI Resume Truth Detector</h1>
+        <p>Upload your resume text file to get instant feedback and ATS score.</p>
+        
+        <div class="upload-box">
+            <input type="file" id="resumeUpload" accept=".txt">
+            <button id="analyzeBtn" class="btn">Analyze Resume</button>
+        </div>
+
+        <div id="results" class="hidden">
+            <h3>Analysis Results</h3>
+            <p><strong>Overall Score:</strong> <span id="score">--</span>/100</p>
+            <p><strong>Feedback:</strong> <span id="feedback">Upload a resume to see suggestions.</span></p>
+            
+            <div id="tips-box">
+                <h4>💡 Improvement Tips:</h4>
+                <ul id="tipsList"></ul>
+            </div>
+        </div>
+        
+        <button id="logoutBtn" class="btn secondary-btn" style="margin-top: 15px;">Logout</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
